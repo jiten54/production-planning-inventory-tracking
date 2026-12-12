@@ -1,0 +1,6 @@
+{
+  "name": "Production Planning & Inventory Management System",
+  "description": "Manufacturing production planning and inventory control dashboard with simulated dataset, KPI engine, shortage alerts, and Python portfolio deliverables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

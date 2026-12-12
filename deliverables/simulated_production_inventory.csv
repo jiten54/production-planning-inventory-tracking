@@ -1,0 +1,15 @@
+product_id,product_name,product_line,raw_material_name,unit,opening_stock,material_received,material_consumed,closing_stock,planned_production,actual_production,pending_orders,reorder_level,material_per_unit,max_stock_capacity,supplier_lead_time_days,unit_cost_usd,data_origin
+PRD-101,Precision Valve Assembly V4,Fluid Control,316L Stainless Steel Bar,kg,1200,800,1680,320,450,336,140,500,5.0,2500,10,14.50,SIMULATED
+PRD-102,Industrial Gearbox Unit G2,Powertrain,High-Carbon Bearing Steel,kg,2400,1500,2600,1300,520,520,180,900,5.0,4000,7,11.20,SIMULATED
+PRD-103,Hydraulic Pump Housing H8,Hydraulics,6061-T6 Aluminum Billet,kg,950,400,1140,210,320,228,110,450,5.0,2000,12,8.75,SIMULATED
+PRD-104,CNC Servo Enclosure S1,Automation,Sheet Steel Cold-Rolled 2mm,kg,1800,1200,2100,900,700,700,200,800,3.0,3500,5,4.20,SIMULATED
+PRD-105,High-Pressure Seal Kit K9,Fluid Control,Viton Fluoroelastomer O-Rings,pcs,3500,1000,3900,600,800,650,240,1200,6.0,6000,14,1.85,SIMULATED
+PRD-106,Heavy-Duty Rotor Shaft R3,Powertrain,4140 Chromoly Alloy Rod,kg,1600,1400,1920,1080,480,480,150,750,4.0,3000,8,9.60,SIMULATED
+PRD-107,Brushless Stator Core M5,Automation,Enameled Copper Winding Wire,kg,820,300,960,160,300,240,95,350,4.0,1500,11,16.40,SIMULATED
+PRD-108,Pneumatic Manifold Block P2,Fluid Control,Brass C360 Extruded Stock,kg,1100,900,1260,740,420,420,120,600,3.0,2200,6,12.10,SIMULATED
+PRD-109,Submersible Impeller Cast C7,Hydraulics,Ductile Cast Iron Blank,pcs,420,180,460,140,500,460,160,220,1.0,800,15,28.00,SIMULATED
+PRD-110,Thermal Control Module T6,Automation,Aluminum Extruded Heatsink,pcs,1500,1200,1450,1250,725,725,180,600,2.0,2800,5,7.30,SIMULATED
+PRD-111,Planetary Carrier Ring G9,Powertrain,Case-Hardened Gear Blank,pcs,600,200,570,230,600,570,190,280,1.0,1000,12,34.50,SIMULATED
+PRD-112,Hydraulic Actuator Cylinder A4,Hydraulics,Honed Seamless Steel Tube,m,900,350,1040,210,550,520,175,400,2.0,1600,9,22.00,SIMULATED
+PRD-113,Corrosion Shield Coating C2,Fluid Control,Polyurethane Protective Resin,L,650,150,510,290,520,510,90,320,1.0,1000,7,18.50,SIMULATED
+PRD-114,Precision Spindle Cartridge P8,Automation,Ceramic Hybrid Ball Bearings,pcs,2200,1600,1760,2040,440,440,100,800,4.0,2600,6,19.25,SIMULATED
